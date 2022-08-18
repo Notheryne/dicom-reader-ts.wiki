@@ -1,7 +1,4 @@
-
-## Compatibility
-
-### Transfer Syntax
+## Transfer Syntax
 
 The table below presents most common [transfer syntaxes](https://dicom.nema.org/medical/Dicom/2016e/output/chtml/part05/chapter_10.html) used and how (and if) they work with this library. It's fair to say most DICOMs' data can be read, but displaying isn't as advanced. 
 
@@ -25,7 +22,7 @@ The table below presents most common [transfer syntaxes](https://dicom.nema.org/
 | 1.2.840.10008.1.2.5    | RLE Lossless                                                                                   | Yes           | No               |                                                |
 
 
-### Photometric Interpretation
+## Photometric Interpretation
 
 [https://dicom.nema.org/medical/Dicom/2016e/output/chtml/part03/sect_C.7.6.3.html](Photometric interpretation) shows the way in which colors are encoded into the image. The "standard" black and grey images are mostly MONOCHROME2, but there are several options. The table below shows the support for them in current version.
 

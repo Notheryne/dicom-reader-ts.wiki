@@ -1,4 +1,4 @@
-# DICOM Image Annotator
+## DICOM Image Annotator
 
 It's a TypeScript library to open, parse and possibly display DICOM images in the browser or in node environment.
 

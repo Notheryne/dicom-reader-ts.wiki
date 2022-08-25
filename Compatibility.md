@@ -24,7 +24,7 @@ The table below presents most common [transfer syntaxes](https://dicom.nema.org/
 
 ## Photometric Interpretation
 
-[Photometric interpretation]([https://dicom.nema.org/medical/Dicom/2016e/output/chtml/part03/sect_C.7.6.3.html]) shows the way in which colors are encoded into the image. The "standard" black and grey images are mostly MONOCHROME2, but there are several options. The table below shows the support for them in current version.
+[Photometric interpretation](https://dicom.nema.org/medical/Dicom/2016e/output/chtml/part03/sect_C.7.6.3.html) shows the way in which colors are encoded into the image. The "standard" black and grey images are mostly MONOCHROME2, but there are several options. The table below shows the support for them in current version.
 
 
 | Photometric Interpretation | Can it be displayed | Notes                       |

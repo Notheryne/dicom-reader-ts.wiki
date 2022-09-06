@@ -20,7 +20,7 @@ Example row: `'00020010': ['UI', '1', 'Transfer Syntax UID', '', 'TransferSyntax
 
 DICOM uses various UIDs to encode the data like transfer syntax. This contains a list of Known UIDs used to recognize them in a file.
 
-## Image Annotator
+## DICOM Reader TS
 
 ### DicomDictionaryEntriesEnum
 
@@ -50,7 +50,7 @@ Values:
 
 ### Default values for displaying pixel data
 
-- DefaultCanvasId - 'image-annotator-canvas'
+- DefaultCanvasId - 'dicom-reader-canvas'
 - DefaultScrollSensitivity - 0.001
 - DefaultBrightnessSensitivity - 10
 - DefaultMinBrightness - 0.3

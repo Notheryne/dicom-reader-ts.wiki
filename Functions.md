@@ -6,7 +6,7 @@ This module handles displaying pixelData onto canvas and some manipulation of th
 
 ### displayImage(elementId: string, dataset: FullDataset, options?: IDisplayImageOptions): void
 
-This function provides a way to display image in the div element with given id. It will create a canvas inside with id `image-annotator-canvas` or use it if it already exists. **Note:** you need to have the dataset already generated before using this function.
+This function provides a way to display image in the div element with given id. It will create a canvas inside with id `dicom-reader-canvas` or use it if it already exists. **Note:** you need to have the dataset already generated before using this function.
 
 |   Param   |            Type            |                                                                                                                              Description                                                                                                                             |
 |:---------:|:--------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
